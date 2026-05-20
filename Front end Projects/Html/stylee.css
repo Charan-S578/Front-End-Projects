@@ -1,0 +1,22 @@
+
+        h2 {
+            background-color: lightcyan;
+            color: blue;
+            text-decoration: underline;
+            font-style: italic;
+        }
+
+        * {
+            font-style: inherit;
+            text-decoration: underline;
+            background-color: aquamarine;
+            color: blue;
+        }
+
+            .pp {
+                font-style: calc();
+                color: red;
+            }
+            .centeral {
+                text-align: center;
+            }

@@ -1,0 +1,109 @@
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial;
+}
+
+/* Navbar */
+nav {
+    position: fixed;
+    width: 100%;
+    background: #111;
+    padding: 10px;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+nav ul li {
+    margin: 0 15px;
+}
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Sections */
+section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+/* Home */
+#home {
+    background: linear-gradient(to right, #00bfff, #0077ff);
+    color: white;
+    height: 100vh;
+}
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.skill {
+    background: black;
+    color: white;
+    margin: 10px;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Projects */
+.projects-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.project-card {
+    width: 280px;
+    margin: 15px;
+    padding: 15px;
+    background: #f4f4f4;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+.project-card:hover {
+    transform: scale(1.05);
+}
+.project-card img {
+    width: 100%;
+}
+
+/* Animation */
+.fade-in {
+    animation: fadeIn 1.5s ease-in;
+}
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    padding: 10px;
+}

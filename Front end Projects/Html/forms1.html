@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sample form</title>
+</head>
+<body>
+    <h1>Student Information form</h1>
+    <form>
+        <fieldset>
+            <legend>Personal Details</legend>
+    <label for="Full Name">Full Name :</label>
+    <input type="text" id="Full Name" name="name" placeholder="Enter your name">
+    <br>
+    <br>
+    <label for="email">Email *:</label>
+    <input type="email" id="email" name="email" placeholder="Enter email address" required>
+    <br>
+    <br>
+    <label for="pwd">Password :</label>
+    <input type="password" id="pwd" name="password" placeholder="Enter your password" required>
+    <br>
+    <br>
+    <label for="age">Age :</label>
+    <input type="number" id="age" name="age" placeholder="Enter your age" min="18" max="60">
+    <br>
+    <br>
+    <label for="DOB">DOB :</label>
+    <input type="date" id="DOB" name="date" placeholder="Enter your date of birth">
+    <br>
+    <br>
+    <label for="bio">Short bio :</label>
+    <textarea id="bio" name="bio" placeholder="Write here....." rows="10" cols="30">
+        Tell us yourself.....
+    </textarea>
+    </fieldset>
+    <br>
+    <br>
+    <fieldset>
+        <legend>Genders</legend>
+        <br>
+    <label>Gender :</label>
+    <br>
+    <input type="radio" name="gender" value="m"> Male
+    <br>
+    <input type="radio" name="gender" value="f"> Female
+    <br>
+    <input type="radio" name="gender" value="others"> Others
+    <br>
+    </fieldset>
+    <br>
+    <br>
+    <fieldset>
+        <legend>Area of intrest</legend>
+        <br>
+    <label>Skills :</label>
+    <br>
+    <input type="checkbox" name="option1" value="web development"> Web development
+    <br>
+    <input type="checkbox" name="option2" value="artificial intellegence"> Artificial intellegence
+    <br>
+    <input type="checkbox" name="option3" value="software testing"> Software testing
+</fieldset>
+<br>
+<br>
+<fieldset>
+    <legend>Programming sill level</legend>
+    <br>
+<label for="skill">Rate your skill :</label>
+<input type="range" id="skill" name="skill" min="1" max="10">
+</fieldset>
+<br>
+<br>
+<fieldset>
+    <legend>Upload your photo</legend>
+<label for="file">photo :</label>
+<input type="file" id="file" name="file">
+</fieldset>
+<br>
+<br>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+    <button type="cancel">Cancel</button>
+    </form>
+</body>
+</html>

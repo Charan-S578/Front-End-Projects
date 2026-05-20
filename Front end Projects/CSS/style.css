@@ -1,0 +1,52 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+#container {
+    height: 300px;
+    width: 100%;
+    border: 2px solid purple;
+    display: flex; 
+    flex-wrap: wrap;
+    flex-direction: row;
+    column-gap: 10px;
+    align-content: stretch; 
+    align-items: start; 
+}
+
+#container div {
+    height: 30px;
+    width: 100px;
+    border: 2px solid violet;
+    background-color: aqua;
+}
+
+
+#container #Ch {
+    flex-grow: 1;
+    flex-shrink: 8;
+    flex-basis: 25%;
+    align-self: center;
+    order: 4;
+}
+
+#container #Mo {
+    flex-grow: 2;
+    flex-shrink: 8;
+    flex-basis: 30%;
+    align-self: flex-end;
+    order: 3;
+}
+
+#container #Ra {
+    flex-grow: 1;
+    flex-shrink: 8;
+    order: 2;
+}
+
+#container #Pr {
+    flex-shrink: 8;
+    align-self: flex-start;
+    order: 1;
+}

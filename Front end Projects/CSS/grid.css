@@ -1,0 +1,26 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    font-size: 20px;
+    box-sizing: border-box;
+}
+
+.box {
+    background-color: green;
+    color: white;
+    padding: 10px; 
+    height: 20vh; 
+}
+
+.container {
+    display: grid;
+    gap: 40px 10px;
+grid-template-columns: 1fr 1fr 1fr ;
+grid-template-rows: 1fr 1fr 1fr ;
+}
+.container .box-1 {
+    grid-column:1/4;
+}
+.container .box-4 {
+    grid-row: 4/7;
+}

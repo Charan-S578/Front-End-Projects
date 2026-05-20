@@ -1,0 +1,13 @@
+var k = "true";
+var l = "false";
+		
+		System.out.println("true && true ? "+(k && k));
+		System.out.println("true && false ? "+(k && l));
+		System.out.println("false && true ? "+(l && k));
+		System.out.println("false && false ? "+(l && l));
+		
+		
+		System.out.println("true || true ? "+(k || k));
+		System.out.println("true || false ? "+(k || l));
+		System.out.println("false || true ? "+(l || k));
+		System.out.println("false || false ? "+(l || l));
